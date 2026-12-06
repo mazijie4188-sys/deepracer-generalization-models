@@ -21,14 +21,16 @@ The model package contains one general policy and seven track-specific specialis
 
 ## Download
 
-Open the **Releases** section of this repository and download **Supplementary_Models.zip** from the release assets.
+The model files are included directly in this repository. On the anonymous repository page, use the **ZIP** download button. On GitHub, select **Code > Download ZIP**.
 
-The model weights are contained in this uploaded archive. GitHub’s automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain the repository files rather than the model package.
+After extracting the archive, open the top-level folder containing **README.txt**, **general_policy**, and **specialist_2018** through **specialist_2024**. Follow **README.txt** for model-loading and frozen-policy evaluation instructions.
+
+The same model files and instructions are also provided with the manuscript as **Supplementary_Models.zip**.
 
 ## Package Structure
 
 ```text
-Supplementary_Models.zip
+Model package root/
 ├── README.txt
 ├── general_policy/
 │   └── model/
