@@ -1,0 +1,2 @@
+# Preserve model metadata bytes from the distributed package.
+*.json -text
